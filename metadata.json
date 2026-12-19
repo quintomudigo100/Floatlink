@@ -1,0 +1,6 @@
+{
+  "name": "FloatLink",
+  "description": "Kenyan digital wallet, agent banking, 15% interest savings, double-entry ledger, and real-time transaction explorer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
